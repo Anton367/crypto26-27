@@ -174,7 +174,7 @@ def main():
     #5
     k = random.randrange(pk_A[1])
     print(f"k = {k}")
-    sent_key = send_key(msg, pk_B, sk_A)
+    sent_key = send_key(k, pk_B, sk_A)
     print(f"sent = {sent_key}")
     msg_is_correct = receive_key(sent_key, sk_B, pk_A)
     print(f"k is received and is correct: {msg_is_correct}")
